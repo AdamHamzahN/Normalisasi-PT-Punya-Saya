@@ -1,0 +1,57 @@
+PT. Punya Saya
+
+UNF
+trPenjualan :
+NamaPembeli + KodePembeli + AlamatPembeli + NomorPenjulan + TanggalPenjualan + JenisPenjualan + KodeJenisPenjualan +
+{KodeBarang + NamaBarang + Kuantitas + Satuan + Harga + Jumlah + Total + Bayar + Sisa + Kembali} + 
+Bagian + NamaKaryawan + kode Karyawan + namaPenerima
+
+
+1NF
+trPenjualan :
+NamaPembeli + @KodePembeli + AlamatPembeli +  @NomorPenjualan + TanggalPenjualan 
++ JenisPenjualan + @KodeJenisPenjualan + @KodeBarang + NamaBarang + Kuantitas + Satuan + Harga + @kodeBagian + Bagian + NamaKaryawan  + @kodeKaryawan + @kodePenerima + namaPenerima 
++ TelpPembeli + AlamatKaryawan + TelpKaryawan
+
+
+
+2NF
+trHeaderPenjualan :
+NamaPembeli + @KodePembeli + AlamatPembeli +  @NomorPenjualan + TanggalPenjualan + JenisPenjualan + @KodeJenisPenjualan +  @kodeBagian + Bagian + NamaKaryawan  + @kodeKaryawan + @kodePenerima + namaPenerima 
++ TelpPembeli + AlamatKaryawan + TelpKaryawan
+
+TrDetailPenjualan :
+@KodeBarang + @NomorPenjualan +  Kuantitas 
+
+MsBarang :
+@KodeBarang + NamaBarang + Satuan + Harga
+
+
+
+3NF
+TrHeaderPenjualan :
+@NomorPenjualan + TanggalPenjualan + namaPenerima + #kodeJenisPenjualan + #KodePembeli + #KodeKaryawan
+
+MsPembeli :
+@KodePembeli + AlamatPembeli + TelpPembeli + NamaPembeli
+
+MsKaryawan :
+@kodeKaryawan +  NamaKaryawan +  AlamatKaryawan + TelpKaryawan + #KodeBagian
+
+MsBagian :
+@kodeBagian + Bagian
+
+MsJenisPenjualan :
+@KodeJenisPenjualan + JenisPenjualan 
+
+MsBarang :
+@KodeBarang + NamaBarang + Satuan + Harga
+
+TrDetailPenjualan :
+#KodeBarang + #NomorPenjualan +  Kuantitas 
+
+
+
+
+
+
